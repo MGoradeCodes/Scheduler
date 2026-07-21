@@ -1,0 +1,23 @@
+.underline-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #8B5E3C transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.SignUpTextField {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #C68A5A transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.LoginAndSignUpButtons{
+    -fx-background-color: #A47148;
+}
+
+.LoginAndSignUpButtons:hover{
+    -fx-background-color: #8B5E3C;
+}
+.LoginAndSignUpButtons:pressed {
+    -fx-background-color: #6F4428;
+}
+
