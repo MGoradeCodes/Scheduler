@@ -12,7 +12,7 @@ import java.util.List;
 public class UserService {
 
     private List<User> users = new ArrayList<>();
-    File file = new File("src/main/java/com/manthan/scheduler/data/users.json");
+    File file = new File("com/manthan/scheduler/data/users.json");
     private User currentUser;
     private static UserService instance;
 

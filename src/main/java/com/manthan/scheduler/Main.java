@@ -35,14 +35,16 @@ public class Main extends Application {
 
             } else {
 
-                fxml = "/com/manthan/scheduler/Login.fxml";
+                fxml = "/com/manthan/scheduler/LoginDashboard.fxml";
             }
 
         } else {
 
-            fxml = "/com/manthan/scheduler/Login.fxml";
+            fxml = "/com/manthan/scheduler/LoginDashboard.fxml";
         }
 
+        System.out.println("FXML path: " + fxml);
+        System.out.println("URL: " + Main.class.getResource(fxml));
         FXMLLoader loader = new FXMLLoader(
                 Main.class.getResource(fxml)
         );

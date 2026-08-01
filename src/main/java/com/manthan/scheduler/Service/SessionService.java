@@ -7,7 +7,7 @@ import java.io.File;
 import java.io.IOException;
 
 public class SessionService {
-    private final File file = new File("src/main/java/com/manthan/scheduler/data/Session.json");
+    private final File file = new File("com/manthan/scheduler/data/session.json");
     ObjectMapper mapper = new ObjectMapper();
 
     public Session loadSession() throws IOException {
